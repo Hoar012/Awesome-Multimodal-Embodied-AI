@@ -13,7 +13,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 ## Our works
 <!-- --- -->
 
-🔥🔥🔥 **Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**  
+🔥🔥🔥 **FAR: Failure-Aware Retry for Test-Time Recovery and Continual Policy Improvement (CoRL 2026)**  
 <p align="center">
     <img src="./assets/FAR.png" width="85%" height="85%">
 </p>
@@ -37,7 +37,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 🔥🔥🔥 **Reason Twice: Segmentation via Candidate Discovery and Comparative Reasoning (WACV 2027)**
 <p align="center">
-    <img src="./assets/Rea2Seg.png" width="75%" height="75%">
+    <img src="./assets/Rea2Seg.png" width="70%" height="70%">
 </p>
 <div align="center" style="font-size: 32px;">
   [<a href="https://arxiv.org/pdf/2606.09303">📖 Paper</a>] 
