@@ -20,6 +20,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 <div align="center" style="font-size: 32px;">
   [<a href="https://arxiv.org/pdf/2608.24042">📖 Paper</a>] 
   [<a href="https://hoar012.github.io/HSR-Project/">🌟 Website</a>]
+  [<a href="https://github.com/Hoar012/HSR">💾 Code</a>]
 </div>
 
 ---
