@@ -25,6 +25,18 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 ---
 
+🔥🔥🔥 **Reason Twice: Segmentation via Candidate Discovery and Comparative Reasoning**  
+<p align="center">
+    <img src="./assets/Rea2Seg.png" width="75%" height="75%">
+</p>
+<div align="center" style="font-size: 32px;">
+  [<a href="https://arxiv.org/pdf/2606.09303">📖 Paper</a>] 
+  [<a href="https://snowball521.github.io/Rea2Seg-Project/">🌟 Website</a>]
+  [<a href="https://github.com/snowball521/Rea2Seg">💾 Code</a>]
+</div>
+
+---
+
 
 **Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**  
 <p align="center">
