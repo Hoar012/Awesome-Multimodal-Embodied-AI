@@ -15,6 +15,16 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 🔥🔥🔥 **Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**  
 <p align="center">
+    <img src="./assets/FAR.png" width="85%" height="85%">
+</p>
+<div align="center" style="font-size: 32px;">
+  [<a href="https://arxiv.org/pdf/2607.01111">📖 Paper</a>] 
+  [<a href="https://hoar012.github.io/FAR-Project/">🌟 Website</a>]
+  [<a href="https://github.com/Hoar012/FAR">💾 Code</a>]
+</div>
+
+🔥🔥🔥 **Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**  
+<p align="center">
     <img src="./assets/HSR.png" width="60%" height="60%">
 </p>
 <div align="center" style="font-size: 32px;">
@@ -25,7 +35,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 ---
 
-🔥🔥🔥 **Reason Twice: Segmentation via Candidate Discovery and Comparative Reasoning**  
+🔥🔥🔥 **Reason Twice: Segmentation via Candidate Discovery and Comparative Reasoning (WACV 2027)**
 <p align="center">
     <img src="./assets/Rea2Seg.png" width="75%" height="75%">
 </p>
@@ -37,8 +47,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 ---
 
-
-**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning**  
+**Vlaser: Vision-Language-Action Model with Synergistic Embodied Reasoning (ICLR 2026)**  
 <p align="center">
     <img src="./assets/vlaser.png" width="80%" height="80%">
 </p>
@@ -50,7 +59,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 ---
 
-**Grounding Actions in Camera Space: Observation-Centric Vision-Language-Action Policy**  
+**Grounding Actions in Camera Space: Observation-Centric Vision-Language-Action Policy (AAAI 2026)**  
 <p align="center">
     <img src="./assets/OC-VLA.png" width="100%" height="100%">
 </p>
