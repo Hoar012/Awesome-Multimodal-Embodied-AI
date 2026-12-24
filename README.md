@@ -25,7 +25,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 
 ---
 
-🔥🔥🔥 **Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models**  
+🔥🔥🔥 **Hierarchical Skill Retrieval for Data-Efficient Adaptation of Vision-Language-Action Models (RA-L)**  
 <p align="center">
     <img src="./assets/HSR.png" width="60%" height="60%">
 </p>
