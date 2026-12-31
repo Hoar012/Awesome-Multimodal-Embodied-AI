@@ -268,6 +268,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 ## 📊 Benchmarks and Datasets
 
 - [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
+- [Global Robot Index](https://globalrobotindex.com/en/statistics?utm_source=github&utm_medium=referral&utm_campaign=robot_data_dec26&utm_content=multimodal_embodied_ai) - Robot hardware specifications by category, with quartiles and observation counts for comparing platforms ([CC BY 4.0 CSVs](https://doi.org/10.5281/zenodo.25751693)).
 <!-- Detection -->
 <!-- Segmentation -->
 <!-- SLAM -->
