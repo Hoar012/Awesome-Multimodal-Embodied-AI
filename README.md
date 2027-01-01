@@ -307,6 +307,7 @@ It is continuously updated 🔥🔥. Contributions and suggestions from the comm
 ### Reasoning
 |  Title  |   Venue  |   Website   |   Code   |
 |:--------|:--------:|:--------:|:--------:|
+| [**GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents**](https://arxiv.org/pdf/2603.24329) | ACL 2026 | [Page](https://hats-ict.github.io/gameplayqa/) | [Github](https://github.com/HATS-ICT/GameplayQA) |
 | [**RoboRefer: Towards Spatial Referring with Reasoning in Vision-Language Models for Robotics**](https://arxiv.org/pdf/2506.04308) | NeurIPS 2025 | [Page](https://zhoues.github.io/RoboRefer/) | [Github](https://github.com/Zhoues/RoboRefer) |
 | [**Robo2VLM: Visual Question Answering from Large-Scale In-the-Wild Robot Manipulation Datasets**](https://arxiv.org/pdf/2505.15517) | NeurIPS 2025 | [Page](https://berkeleyautomation.github.io/robo2vlm/) | [Github](https://github.com/KeplerC/robo2VLM) |
 | [**NuScenes-SpatialQA: A Spatial Understanding and Reasoning Benchmark for Vision-Language Models in Autonomous Driving**](https://arxiv.org/pdf/2504.03164) | ICCV 2025 | [Page](https://taco-group.github.io/NuScenes-SpatialQA/) | [Github](https://github.com/taco-group/NuScenes-SpatialQA) |
